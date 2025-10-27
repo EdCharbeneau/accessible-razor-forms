@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
-namespace Accessible_Forms.Pages
+namespace AccessibleRazorForms.Pages
 {
     public class IndexModel : PageModel
     {
